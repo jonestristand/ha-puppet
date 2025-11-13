@@ -1,0 +1,28 @@
+{
+  "tasks": {
+    "dev": "deno run --watch --env --allow-net --allow-env --allow-read --allow-run --allow-sys --allow-write --allow-ffi src/main.ts",
+    "start": "deno run --env --allow-net --allow-env --allow-read --allow-run --allow-sys --allow-write --allow-ffi src/main.ts"
+  },
+  "imports": {
+    "express": "npm:express@4.18.2",
+    "puppeteer": "npm:puppeteer@24.26.1",
+    "sharp": "npm:sharp@0.34.4",
+    "@/": "./src/"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window", "dom"]
+  },
+  "fmt": {
+    "useTabs": false,
+    "lineWidth": 100,
+    "indentWidth": 2,
+    "semiColons": true,
+    "singleQuote": true,
+    "proseWrap": "preserve"
+  },
+  "lint": {
+    "rules": {
+      "tags": ["recommended"]
+    }
+  }
+}
